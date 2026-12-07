@@ -1,0 +1,20 @@
+{
+  "name": "prime_tunnel",
+  "package": "prime-tunnel",
+  "version": "1.0.0",
+  "title": "مكتبة prime_tunnel — مكتبة prime_tunnel للغة APL للغة APL",
+  "description": "مكتبة prime_tunnel للغة APL. كلمات عربية للغة APL تلف حزمة prime_tunnel.",
+  "entry": "prime_tunnel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prime-tunnel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prime_tunnel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prime_tunnel"
+}
